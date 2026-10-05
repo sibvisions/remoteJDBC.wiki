@@ -1,5 +1,3 @@
-# DBeaver Configuration for Remote JDBC via HTTP/HTTPS
-
 This documentation describes how to configure DBeaver to connect to a database via a Remote JDBC server (middleware using HTTP/HTTPS), using the `remoteJDBC` driver.
 
 ---
