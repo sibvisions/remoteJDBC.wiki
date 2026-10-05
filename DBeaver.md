@@ -26,8 +26,8 @@ Since this is a custom HTTP-based driver, it must be set up as a user-defined dr
    * Switch to the **Libraries** tab.
    * Click **Add Artifact**.
    * Enter the Maven coordinates for the `remoteJDBC` driver:
-     * **Group ID:** `com.sibvisions.jdbc`
-     * **Artifact ID:** `remotejdbc`
+     * **Group ID:** `com.sibvisions.rjdbc`
+     * **Artifact ID:** `rjdbc-driver`
      * **Version:** The desired version (refer to the [official GitHub repository of sibvisions/remoteJDBC](https://github.com/sibvisions/remoteJDBC))
    * Click **Download/Update** to let DBeaver automatically fetch the artifact and its dependencies.
    * Confirm with **OK**.
