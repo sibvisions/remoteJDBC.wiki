@@ -11,7 +11,7 @@ This documentation describes how to configure DBeaver to connect to a database v
 
 ---
 
-## 2. Step-by-Step: Creating the Driver in DBeaver & Defining the Driver Type
+## 2. Creating the Driver
 
 Since this is a custom HTTP-based driver, it must be set up as a user-defined driver in the Driver Manager. The specific **driver type (class name)** must be defined during this creation process:
 
@@ -36,7 +36,7 @@ Since this is a custom HTTP-based driver, it must be set up as a user-defined dr
 
 ---
 
-## 3. Setting Up the Connection
+## 3. New Connection
 
 1. Launch the connection wizard via **New Database Connection** and select your newly created custom driver.
 2. **Enter Connection Parameters:**
