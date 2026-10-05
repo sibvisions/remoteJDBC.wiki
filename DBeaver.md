@@ -5,7 +5,7 @@ This documentation describes how to configure DBeaver to connect to a database v
 ## 1. Architecture Overview
 
 * **Client:** DBeaver does not connect directly to standard database ports (such as TCP 1521 or 5432), but communicates via the HTTP/HTTPS protocol to a remote JDBC endpoint.
-* **Server / Middleware:** The application server receives the JDBC requests, forwards them to the actual target database, and returns metadata and query results to the client. Server requirres `rjdb-server`
+* **Server / Middleware:** The application server receives the JDBC requests, forwards them to the actual target database, and returns metadata and query results to the client. Server requirres `rjdb-server` and JDBC driver for used database system, e.g. Oracle JDBC driver.
 
 ---
 
