@@ -5,7 +5,7 @@ This documentation describes how to configure DBeaver to connect to a database v
 ## 1. Architecture Overview
 
 * **Client:** DBeaver does not connect directly to standard database ports (such as TCP 1521 or 5432), but communicates via the HTTP/HTTPS protocol to a remote JDBC endpoint.
-* **Server / Middleware:** The application server receives the JDBC requests, forwards them to the actual target database, and returns metadata and query results to the client.
+* **Server / Middleware:** The application server receives the JDBC requests, forwards them to the actual target database, and returns metadata and query results to the client. Server requirres `rjdb-server`
 
 ---
 
@@ -28,7 +28,7 @@ Since this is a custom HTTP-based driver, it must be set up as a user-defined dr
    * Enter the Maven coordinates for the `remoteJDBC` driver:
      * **Group ID:** `com.sibvisions.rjdbc`
      * **Artifact ID:** `rjdbc-driver`
-     * **Version:** The desired version (refer to the [official GitHub repository of sibvisions/remoteJDBC](https://github.com/sibvisions/remoteJDBC))
+     * **Version:** The desired version (refer to the [remoteJDBC](https://github.com/sibvisions/remoteJDBC))
    * Click **Download/Update** to let DBeaver automatically fetch the artifact and its dependencies.
    * Confirm with **OK**.
 
@@ -38,7 +38,11 @@ Since this is a custom HTTP-based driver, it must be set up as a user-defined dr
 
 1. Launch the connection wizard via **New Database Connection** and select your newly created custom driver.
 2. **Enter Connection Parameters:**
-   * **JDBC URL:** Enter the URL pointing to the remote JDBC endpoint (e.g., `jdbc:remote:https://your-appserver.domain.internal/db-gateway`).
+   * **Host** Enter the hostname.   
+   * **Port** Enter the port.
+   * **Database** Enter the database name.
    * **Credentials:** Enter the username and password required to access the middleware service or database.
+3. **Enter driver properties**
+   * Enter `jdbcUrl` for the database behind application server (e.g. `jdbc:oracle:thin:@localhost:1521/XE`)
 3. **Test and Finish:**
    * Click **Test Connection** to verify reachability over the HTTP/HTTPS channel and complete the wizard.
