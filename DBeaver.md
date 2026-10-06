@@ -4,8 +4,8 @@ This documentation describes how to configure DBeaver to connect to a database v
 
 ## 1. Architecture Overview
 
-* **Client:** DBeaver does not connect directly to standard database ports (such as TCP 1521 or 5432), but communicates via the HTTP/HTTPS protocol to a remote JDBC endpoint.
-* **Server / Middleware:** The application server receives the JDBC requests, forwards them to the actual target database, and returns metadata and query results to the client. Server requirres `rjdb-server` and JDBC driver for used database system, e.g. Oracle JDBC driver.
+* **Client:** DBeaver does not connect directly to standard database ports (such as TCP 1521 or 5432), but communicates via the HTTP/HTTPS protocol to a remote JDBC endpoint. Client requires `rjdbc-driver` and not the database specific driver.
+* **Server / Middleware:** The application server receives the JDBC requests, forwards them to the actual target database, and returns metadata and query results to the client. Server requires `rjdb-server` and JDBC driver for used database system, e.g. Oracle JDBC driver.
 
 ---
 
@@ -18,19 +18,19 @@ Since this is a custom HTTP-based driver, it must be set up as a user-defined dr
 2. **Create a New Driver:**
    Click **New** and fill in the parameters:
    * **Driver Name:** `Remote JDBC (HTTP)` (or a custom name of your choice)
-   * **Class Name (Driver Class):** Enter the specific driver class provided by `remoteJDBC`.
+   * **Class Name (Driver Class):** `com.sibvisions.rjdbc.RemoteDriver`
    * **Driver Type:** Although the connection is tunneled over HTTP, `remoteJDBC` fully supports the transmission of database-specific metadata. By choosing or matching the appropriate driver type configuration for your target database, DBeaver will display not only generic views but also **database-specific views**, system catalogs, and vendor-specific functions (e.g., for Oracle, PostgreSQL, etc.) in the object navigator.
    * **URL Template:** Matches the driver's schema, e.g., `jdbc:rjdbc:http://{host}:{port}/appname/jdbc/`
-   * **Standard Port:** The port of the application server (e.g., `80`, `443`, or a custom port like `8080`).
+   * **Standard Port:** The port of the application server (e.g., `80`, `443`, or a custom port like `8080`)
 3. **Add Maven Artifact:**
-   * Switch to the **Libraries** tab.
-   * Click **Add Artifact**.
+   * Switch to the **Libraries** tab
+   * Click **Add Artifact**
    * Enter the Maven coordinates for the `remoteJDBC` driver:
      * **Group ID:** `com.sibvisions.rjdbc`
      * **Artifact ID:** `rjdbc-driver`
      * **Version:** The desired version (refer to the [remoteJDBC](https://github.com/sibvisions/remoteJDBC))
-   * Click **Download/Update** to let DBeaver automatically fetch the artifact and its dependencies.
-   * Confirm with **OK**.
+   * Click **Download/Update** to let DBeaver automatically fetch the artifact and its dependencies
+   * Confirm with **OK**
 
 ---
 
