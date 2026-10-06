@@ -1,13 +1,9 @@
 This documentation describes how to configure DBeaver to connect to a database via a Remote JDBC server (middleware using HTTP/HTTPS), using the `remoteJDBC` driver.
 
----
-
 ## 1. Architecture Overview
 
 * **Client:** DBeaver does not connect directly to standard database ports (such as TCP 1521 or 5432), but communicates via the HTTP/HTTPS protocol to a remote JDBC endpoint. Client requires `rjdbc-driver` and not the database specific driver.
 * **Server / Middleware:** The application server receives the JDBC requests, forwards them to the actual target database, and returns metadata and query results to the client. Server requires `rjdb-server` and JDBC driver for used database system, e.g. Oracle JDBC driver.
-
----
 
 ## 2. Creating the Driver
 
@@ -31,8 +27,6 @@ Since this is a custom HTTP-based driver, it must be set up as a user-defined dr
      * **Version:** The desired version (refer to the [remoteJDBC](https://github.com/sibvisions/remoteJDBC))
    * Click **Download/Update** to let DBeaver automatically fetch the artifact and its dependencies
    * Confirm with **OK**
-
----
 
 ## 3. New Connection
 
