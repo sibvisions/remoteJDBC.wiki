@@ -16,8 +16,8 @@ Remote JDBC enables secure database access over standard web protocols (HTTP/HTT
 
 Choose your preferred database client below for step-by-step setup instructions, including driver creation via Maven artifacts:
 
-* **[DBeaver](./DBeaver)** – Step-by-step guide for setting up `remoteJDBC` in DBeaver.
-* **[DbVisualizer](./DbVisualizer)** – Step-by-step guide for setting up `remoteJDBC` in DbVisualizer.
+* **[DBeaver](./DBeaver)** – Step-by-step guide for setting up `remoteJDBC` in DBeaver
+* **[DbVisualizer](./DbVisualizer)** – Step-by-step guide for setting up `remoteJDBC` in DbVisualizer
 
 ---
 
