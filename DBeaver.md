@@ -14,7 +14,7 @@ This documentation describes how to configure DBeaver to connect to a database v
 Since this is a custom HTTP-based driver, it must be set up as a user-defined driver in the Driver Manager. The specific **driver type** must be defined during this creation process:
 
 1. **Open Driver Manager:** 
-   Go to `Database` -> `Driver Manager` in DBeaver.
+   Go to `Database` -> `Driver Manager` in DBeaver
 2. **Create a New Driver:**
    Click **New** and fill in the parameters:
    * **Driver Name:** `Remote JDBC (HTTP)` (or a custom name of your choice)
@@ -38,11 +38,11 @@ Since this is a custom HTTP-based driver, it must be set up as a user-defined dr
 
 1. Launch the connection wizard via **New Database Connection** and select your newly created custom driver.
 2. **Enter Connection Parameters:**
-   * **Host** Enter the hostname.   
-   * **Port** Enter the port.
-   * **Database** Enter the database name.
-   * **Credentials:** Enter the username and password required to access the middleware service or database.
+   * **Host** Enter the hostname
+   * **Port** Enter the port
+   * **Database** Enter the database name
+   * **Credentials:** Enter the username and password required to access the middleware service or database
 3. **Enter driver properties**
    * Enter `jdbcUrl` for the database behind application server (e.g. `jdbc:oracle:thin:@localhost:1521/XE`)
 3. **Test and Finish:**
-   * Click **Test Connection** to verify reachability over the HTTP/HTTPS channel and complete the wizard.
+   * Click **Test Connection** to verify reachability over the HTTP/HTTPS channel and complete the wizard
