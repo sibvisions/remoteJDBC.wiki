@@ -9,7 +9,7 @@ This documentation describes how to configure DbVisualizer to connect to a datab
 
 ---
 
-## 2. Step-by-Step: Creating a Custom Driver in DbVisualizer
+## 2. Creating the Driver
 
 Since this is an HTTP-based custom driver, it must be added as a User Driver in DbVisualizer's Driver Manager:
 
@@ -32,7 +32,7 @@ Since this is an HTTP-based custom driver, it must be added as a User Driver in 
 
 ---
 
-## 3. Setting Up the Connection
+## 3. New Connection
 
 1. Open the Connection Wizard via `Database` -> `Create Database Connection` (or the plus icon in the Databases tab toolbar)
 2. **Select the Driver:**
