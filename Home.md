@@ -33,7 +33,7 @@ To integrate the driver into your clients or applications, use the official Mave
 </dependency>
 ```
 
-For further technical details, source code, and updates, visit the [official GitHub repository of remoteJDBC](https://github.com/sibvisions/remoteJDBC).
+For further technical details, source code, and updates, visit the [see README](https://github.com/sibvisions/remoteJDBC).
 
 For the server-side use: 
 
