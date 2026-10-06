@@ -1,5 +1,3 @@
-# Welcome to the Remote JDBC Wiki
-
 This documentation provides comprehensive guides on how to set up and use **Remote JDBC** via HTTP/HTTPS using the `remoteJDBC` driver. 
 
 Remote JDBC enables secure database access over standard web protocols (HTTP/HTTPS), eliminating the need for direct, exposed database ports or complex VPN infrastructures.
@@ -27,17 +25,32 @@ Choose your preferred database client below for step-by-step setup instructions,
 
 To integrate the driver into your clients or applications, use the official Maven coordinates:
 
-* **Group ID:** `com.sibvisions.rjdbc`
-* **Artifact ID:** `rjdbc-driver`
+```
+<dependency>
+    <groupId>com.sibvisions.rjdbc</groupId>
+    <artifactId>rjdbc-driver</artifactId>
+    <version>1.12</version>
+</dependency>
+```
 
 For further technical details, source code, and updates, visit the [official GitHub repository of remoteJDBC](https://github.com/sibvisions/remoteJDBC).
 
 For the server-side use: 
 
-* **Group ID:** `com.sibvisions.rjdbc`
-* **Artifact ID:** `rjdbc-server-javax`
+```
+<dependency>
+    <groupId>com.sibvisions.rjdbc</groupId>
+    <artifactId>rjdbc-server-javax</artifactId>
+    <version>1.12</version>
+</dependency>
+```
 
 or 
 
-* **Group ID:** `com.sibvisions.rjdbc`
-* **Artifact ID:** `rjdbc-server-jakarta`
+```
+<dependency>
+    <groupId>com.sibvisions.rjdbc</groupId>
+    <artifactId>rjdbc-server-jakarta</artifactId>
+    <version>1.12</version>
+</dependency>
+```
