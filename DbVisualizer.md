@@ -1,13 +1,9 @@
 This documentation describes how to configure DbVisualizer to connect to a database via a Remote JDBC server (middleware using HTTP/HTTPS) using the `remoteJDBC` driver.
 
----
-
 ## 1. Architecture Overview
 
 * **Client:** DbVisualizer does not connect directly to standard database ports (such as TCP 1521 or 5432), but communicates via the HTTP/HTTPS protocol to a remote JDBC endpoint. Client requires `rjdbc-driver` and not the database specific driver.
 * **Server / Middleware:** The application server receives the JDBC requests, forwards them to the actual target database, and returns metadata and query results to the client. Server requires `rjdb-server` and JDBC driver for used database system, e.g. Oracle JDBC driver.
-
----
 
 ## 2. Creating the Driver
 
@@ -29,8 +25,6 @@ Since this is an HTTP-based custom driver, it must be added as a User Driver in 
      * **Artifact ID:** `rjdbc-server`
      * **Version:** The desired version (refer to the [official GitHub repository of sibvisions/remoteJDBC](https://github.com/sibvisions/remoteJDBC))
      * Download dependencies
-
----
 
 ## 3. New Connection
 
