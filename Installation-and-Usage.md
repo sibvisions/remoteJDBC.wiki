@@ -33,11 +33,11 @@ For example, when connecting to Oracle, the Oracle JDBC driver must be installed
 
 The client does not need the Oracle JDBC driver.
 
-## Deploying the Server in Tomcat
+## Deploying the Server
 
 The Remote JDBC server is deployed as a normal web application.
 
-A typical Tomcat deployment looks like this:
+A typical deployment looks like this:
 
 ```text
 apache-tomcat/
@@ -486,7 +486,7 @@ For PostgreSQL:
 org.postgresql.Driver
 ```
 
-### Production Connection Problems
+### Connection Problems
 
 For a production configuration, verify that the server has the required settings:
 
