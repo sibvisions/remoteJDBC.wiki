@@ -94,7 +94,7 @@ or:
 https://server.example/myapp/jdbc
 ```
 
-## Development / Test Environment
+## Environment
 
 The development environment is intended for development, testing and integration tests.
 
