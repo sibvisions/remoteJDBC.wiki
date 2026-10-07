@@ -504,7 +504,7 @@ tokenManager=<token manager class>
 
 The client must connect to the Remote JDBC endpoint and provide the configured authentication information.
 
-## Example Production Configuration
+## Example Configuration
 
 A complete production servlet configuration can look like this:
 
@@ -548,7 +548,7 @@ A complete production servlet configuration can look like this:
 
 Do not store real database passwords or authentication tokens in source control.
 
-## Recommended Production Architecture
+## Recommended Architecture
 
 A typical production deployment looks like this:
 
