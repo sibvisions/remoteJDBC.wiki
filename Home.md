@@ -23,7 +23,7 @@ To integrate the driver into your clients or applications, use the official Mave
 <dependency>
     <groupId>com.sibvisions.rjdbc</groupId>
     <artifactId>rjdbc-driver</artifactId>
-    <version>1.12</version>
+    <version>1.14</version>
 </dependency>
 ```
 
@@ -35,7 +35,7 @@ For the server-side use:
 <dependency>
     <groupId>com.sibvisions.rjdbc</groupId>
     <artifactId>rjdbc-server-javax</artifactId>
-    <version>1.12</version>
+    <version>1.14</version>
 </dependency>
 ```
 
@@ -45,6 +45,6 @@ or
 <dependency>
     <groupId>com.sibvisions.rjdbc</groupId>
     <artifactId>rjdbc-server-jakarta</artifactId>
-    <version>1.12</version>
+    <version>1.14</version>
 </dependency>
 ```
